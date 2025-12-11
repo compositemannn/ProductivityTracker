@@ -5,7 +5,7 @@ import sys
 
 class Timer:
 
-    WORK_TIME = 15
+    WORK_TIME = 30 * 60
     SHORT_BREAK = 5 * 60
     LONG_BREAK = 15 * 60
 
@@ -113,12 +113,12 @@ class Timer:
         self._thread = threading.Thread(target=self._run_timer)
         self._thread.start()
 
-pom_timer = Timer()
-print(pom_timer.actual_mode)
-pom_timer.start_session()
-time.sleep(5)
-pom_timer.stop_timer()
-pom_timer.reset_timer()
+# pom_timer = Timer()
+# print(pom_timer.actual_mode)
+# pom_timer.start_session()
+# time.sleep(5)
+# pom_timer.stop_timer()
+# pom_timer.reset_timer()
 
 
                 
